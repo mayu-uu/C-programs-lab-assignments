@@ -185,10 +185,10 @@ We perform Bitwise operation Bit by Bit.
 Example:
 
 1. Bitwise AND\
-   $0 \& 0 = 0$  
-   $0 \& 1 = 0$ \
-   $1 \& 0 = 0$ \
-   $1 \& 1 = 1$
+   $0\&0=0$\ 
+   $0\&1=0$\
+   $1\&0=0$\
+   $1\&1=1$
 
 Now Let's perform $7 \& 4$ \
 Represent the decimal in binary. \
