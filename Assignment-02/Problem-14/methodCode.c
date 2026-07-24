@@ -10,11 +10,11 @@ int sum_of_digit_squares(int n){
 }
 
 int is_happy(int n){
-	int sl=n;
-	int fs=n;
+	int sl=sum_of_digit_squares(n);
+	int fs=sum_of_digit_squares(sum_of_digit_squares(n));
 	while(fs!=sl){
 		sl=sum_of_digit_squares(sl);
-		fs=sum_of_digit_squares(fs);
+		fs=sum_of_digit_squares(sum_of_digit_squares(fs));
 	}
 	return sl==1;
 }
@@ -23,7 +23,7 @@ int main(){
 	int count=0;
 	int num=1;
 	while(count<10){
-		if(ishappy(num)){
+		if(is_happy(num)){
 			printf("%d ", num);
 			count++;
 		}
