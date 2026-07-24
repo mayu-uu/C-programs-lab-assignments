@@ -1,0 +1,1 @@
+ Write a program which takes some numbers and computes the standard deviation of them.

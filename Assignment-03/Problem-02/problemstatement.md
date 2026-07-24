@@ -1,0 +1,2 @@
+Write a program in C to read n values in an array. After that, count the total number of duplicate elements in that array. Then copy the elements except for the duplicate elements of that array into another
+array and display this array in reverse order.
