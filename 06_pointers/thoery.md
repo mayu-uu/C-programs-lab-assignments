@@ -79,7 +79,7 @@ int *f(void){
 
 1. The name of an array is a pointer to it's first elements.
 
-2. The address of the first element of an array of integers **int x[n]** , can be written as &x[0] or (x+i).
+2. The address of the first element of an array of integers **int x[n]** , can be written as &x[0] or (x).
 
 3. Similarly , the address of i-th term of the array can be written as &x[i] or (x+i)
 
