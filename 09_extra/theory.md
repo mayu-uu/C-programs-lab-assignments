@@ -303,3 +303,34 @@ main(){
 ```
 
 ## Command Line argument.
+
+1. It allows users to pass the input values into a C program at the exact moment it is launched from the terminal.
+
+2. This enables us to make program more dynamic and flexible without need of hardcode input values.
+
+3. To accept command line arguments, the standard main() function is modified.
+
+```c
+int main(int argc , char *argv[])
+```
+
+4. **argc** - It is an integer that stores the total number of arguments passed to the program from the command file.
+
+5. The value of _argc_ is at least 1, bacause the oprtaing system passes the executable's own file as the first argument.
+
+6. **argv[]** - is an array of pointers to characters.\
+7. _argv[0]_ - holds the program name. _arg[argc-1]_ holds the last user-supplied argument.
+
+8. _argv[argc]_ is a NULL pointer.
+
+```c
+#include <stdio.h>
+
+int main(int argc, char *argv[]){
+    int count;
+    printf("argc = %d\n" , argc);
+    for(int i = 0 ; i < count ; i++){
+        printf("argv[%d] = %s\n" , argv[count]);
+    }
+}
+```
