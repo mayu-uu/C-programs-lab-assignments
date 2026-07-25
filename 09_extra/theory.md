@@ -244,7 +244,7 @@ return (x)>(y)?(x):(y);
 }
 ```
 
-## Variablr Length Argument
+## Variable Length Argument
 
 1. It is often desirable to implement a function where the number of
    arguments is not known, or is not constant, when the function is
@@ -319,7 +319,7 @@ int main(int argc , char *argv[])
 5. The value of _argc_ is at least 1, bacause the oprtaing system passes the executable's own file as the first argument.
 
 6. **argv[]** - is an array of pointers to characters.\
-7. _argv[0]_ - holds the program name. _arg[argc-1]_ holds the last user-supplied argument.
+7. _argv[0]_ - holds the program name. _argv[argc-1]_ holds the last user-supplied argument.
 
 8. _argv[argc]_ is a NULL pointer.
 
